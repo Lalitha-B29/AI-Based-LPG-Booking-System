@@ -1,0 +1,3 @@
+booked_at,reason,level_percent,days_left,delivery_due
+2026-02-06 18:00:00,predicted_empty,11.9,5.0,2026-02-07 18:00:00
+2026-03-16 14:00:00,predicted_empty,11.6,5.0,2026-03-17 14:00:00
